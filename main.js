@@ -6,7 +6,7 @@ const SUBLIMAKE = {
   horario: 'Lun–Vie 8:00 a.m. – 4:00 p.m., Sáb 8:00 a.m. – 12:00 p.m., Dom Cerrado',
   instagram: 'https://www.instagram.com/sublimake.sv?knvt=MWlseGhpZDR3emwwbA==%27',
   facebook: 'https://www.facebook.com/share/1CtxiLhD3F/',
-  mapa: 'https://maps.app.goo.gl/NjZcUfnJsvgZqk1NA'
+  mapa: 'https://maps.app.goo.gl/5X2zt8eVy8DyYzKp7'
 };
 
 const enlaceWhatsApp = (mensaje) =>
