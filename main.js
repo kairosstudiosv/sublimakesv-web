@@ -1,12 +1,12 @@
 // DATOS DEL NEGOCIO: edite solo este bloque para todo el sitio.
 const SUBLIMAKE = {
-  whatsapp: '503XXXXXXXX', // código de país + número, solo dígitos
-  telefono: '[TELÉFONO]',
-  direccion: '[DIRECCIÓN O PUNTO DE REFERENCIA EN SAN MIGUEL]',
-  horario: '[HORARIO DE ATENCIÓN]',
-  instagram: 'https://www.instagram.com/SU_USUARIO',
-  facebook: 'https://www.facebook.com/SU_PAGINA',
-  mapa: '' // pegue aquí el enlace de Google Maps
+  whatsapp: '50374915399', // código de país + número, solo dígitos
+  telefono: '',
+  direccion: 'Colonia Kury, calle principal, local #15. 3 cuadras arriba de la gasolinera uno roosevelt. San Miguel',
+  horario: 'Lun–Vie 8:00 a.m. – 4:00 p.m., Sáb 8:00 a.m. – 12:00 p.m., Dom Cerrado',
+  instagram: 'https://www.instagram.com/sublimake.sv?knvt=MWlseGhpZDR3emwwbA==%27',
+  facebook: 'https://www.facebook.com/share/1CtxiLhD3F/',
+  mapa: 'https://maps.app.goo.gl/NjZcUfnJsvgZqk1NA'
 };
 
 const enlaceWhatsApp = (mensaje) =>
